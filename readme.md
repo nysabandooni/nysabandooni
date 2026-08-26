@@ -10,6 +10,9 @@
 ---
 
 ### 🛠️ Languages & Tools
+<p align="center">
+  Languages I have learned and will be learning in next 1 year.
+</p>
 
 <p align="left">
   <img src="https://imgs.search.brave.com/g4qCBV3wmAJK1V-IkpVcx7s33YufA8lTFHY44Jcj-w4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy9k/L2Q4L0NfTGFuZ3Vh/Z2VfTG9nby5zdmc" alt="C"/>

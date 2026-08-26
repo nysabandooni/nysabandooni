@@ -11,7 +11,7 @@
 
 ### 🛠️ Languages & Tools
 <p align="center">
-  Languages I have learned and will be learning in next 1 year.
+  Languages I can get along.
 </p>
 
 <p align="left">

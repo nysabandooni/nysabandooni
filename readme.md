@@ -53,7 +53,7 @@
 
 ### 📫 Let's Connect
 
-<p align="left">
+<p align="center">
   <a href="https://www.linkedin.com/in/nysa-bandooni-019968386/" target="_blank">
     <img src="https://imgs.search.brave.com/TyddtjidQp2huQOFruVxu2feQvc-gsAmtOlUvS7RSc8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/ZnJlZXBuZ2xvZ29z/LmNvbS91cGxvYWRz/L2xpbmtlZGluLWxv/Z28td2hpdGUtcG5n/LWltYWdlLTkucG5n" height="50" width="50" alt="LinkedIn"/>
   </a>

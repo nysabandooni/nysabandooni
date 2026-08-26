@@ -35,9 +35,8 @@
 ---
 
 ### 📊 GitHub Stats
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=nysabandooni&show_icons=true&theme=radical" alt="Nysa's GitHub Stats" height="165"/>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=nysabandooni&theme=dark" width="500" />
 </p>
 
 
@@ -56,10 +55,10 @@
 
 <p align="left">
   <a href="https://www.linkedin.com/in/nysa-bandooni-019968386/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://imgs.search.brave.com/TyddtjidQp2huQOFruVxu2feQvc-gsAmtOlUvS7RSc8/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly93d3cu/ZnJlZXBuZ2xvZ29z/LmNvbS91cGxvYWRz/L2xpbmtlZGluLWxv/Z28td2hpdGUtcG5n/LWltYWdlLTkucG5n" height="50" width="50" alt="LinkedIn"/>
   </a>
   <a href="mailto:bandooninysa@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://imgs.search.brave.com/x4GZCS9KsdiBSYFbEnE2kCfIEimlyYkx8fqYA9vk-hE/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly91cGxv/YWQud2lraW1lZGlh/Lm9yZy93aWtpcGVk/aWEvY29tbW9ucy90/aHVtYi84LzhmL0dt/YWlsX2ljb25fJTI4/MjAyNiUyOS5zdmcv/MjUwcHgtR21haWxf/aWNvbl8lMjgyMDI2/JTI5LnN2Zy5wbmc_/dXRtX3NvdXJjZT13/d3cud2lraWRhdGEu/b3JnJmFtcDt1dG1f/Y2FtcGFpZ249aW5k/ZXgmYW1wO3V0bV9j/b250ZW50PXRodW1i/bmFpbA" height="50" width="50" alt="Email"/>
   </a>
 </p>
 
